@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>PSW — Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="site">
+  <header class="header">
+    <a class="logo" href="#">
+      <span class="logo-main">PSW</span>
+      <span class="logo-sub">ARCHIVE</span>
+    </a>
+    <div class="tagline">A COLLECTION OF MOMENTS</div>
+    <a class="collection" href="#archive">컬렉션 보기 ↗</a>
+  </header>
+
+  <main id="archive">
+    <section class="hero">
+      <div class="fromm"><span></span> FROMM ARCHIVE</div>
+      <div class="year" id="year">2026 —</div>
+
+      <h1 id="name">PARKSIWOO</h1>
+      <div class="sub-title" id="subtitle">FROMM PHOTO &amp; VIDEO</div>
+      <div class="script-title">ARCHIVE</div>
+
+      <div class="hero-total" id="heroTotal">0 PHOTOS / 0 VIDEOS</div>
+    </section>
+
+    <section class="controls">
+      <nav class="tabs" aria-label="Media type">
+        <button class="tab is-active" data-type="all">ALL <em id="all">0</em></button>
+        <button class="tab" data-type="photo">PHOTO <em id="photos">0</em></button>
+        <button class="tab" data-type="video">VIDEO <em id="videos">0</em></button>
+      </nav>
+
+      <div class="filters">
+        <select id="month">
+          <option value="all">모든 달</option>
+        </select>
+        <select id="sort">
+          <option value="oldest">오래된순</option>
+          <option value="newest">최신순</option>
+          <option value="name">이름순</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="result-line">
+      <span id="resultText">Đang tải archive…</span>
+      <span id="loading" class="loading-dot"></span>
+    </div>
+
+    <section id="gallery" class="gallery"></section>
+    <div id="empty" class="empty is-hidden">
+      <h2>Không có media</h2>
+      <p>Thêm ảnh/video vào thư mục <b>media/</b>.</p>
+    </div>
+    <div id="loadMore" class="load-more is-hidden">Đang tải thêm…</div>
+  </main>
+
+  <footer class="footer">
+    <span>PSW ARCHIVE</span>
+    <span id="footerYear">2026</span>
+  </footer>
+</div>
+
+<div id="lightbox" class="lightbox is-hidden">
+  <button id="close" class="close" aria-label="Close">×</button>
+  <button id="prev" class="arrow left" aria-label="Previous">‹</button>
+  <div id="viewer" class="viewer"></div>
+  <button id="next" class="arrow right" aria-label="Next">›</button>
+  <div id="caption" class="caption"></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
